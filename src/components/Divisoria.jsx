@@ -4,7 +4,7 @@ const estilo = {
   div: {
     display: "flex",
     flexDirection: "column",
-    borderRadius: "10px",
+    borderRadius: "11px",
     padding: root.spacings.paddingG,
     backgroundColor: root.colors.foreground,
     gap: root.spacings.gap,

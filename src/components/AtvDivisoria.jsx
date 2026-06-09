@@ -32,8 +32,8 @@ export default function AtvDivisoria({ largura }) {
     return (
         <div style={style.container}>
             <p> Teste</p>
-            <div style={style.esquerda}>OI VITINHOOO</div>
-            <div style={style.direita}>OI VITINHOOO</div>
+            <div style={style.esquerda}>eu sou o douglas</div>
+            <div style={style.direita}>vosse não é o douglas</div>
         </div>
     );
 }

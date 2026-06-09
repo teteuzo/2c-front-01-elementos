@@ -12,8 +12,8 @@ export default function AtvBotaoAcaoInterna() {
     
     return (
         <div>
-            <p>Clique abaixo</p>
-            <button onClick={click}>Clique aqui</button>
+            <p>desce um pouco ai</p>
+            <button onClick={click}>aperta eu ai mano</button>
         </div>
     );
 }

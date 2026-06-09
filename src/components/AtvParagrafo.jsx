@@ -7,10 +7,10 @@ Crie e exporte por padrão um componente chamado "AtvParagrafo" que recebe dois 
 
 const style = {
   title: {
-    fontSize: "32px",
+    fontSize: "34px",
   },
   conteudo: {
-    content: "16px",
+    content: "17px",
   }
 }
 

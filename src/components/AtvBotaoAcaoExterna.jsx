@@ -7,8 +7,8 @@ Crie e exporte por padrão um componente chamado "AtvBotaoAcaoExterna" que receb
 export default function AtvBotaoAcaoExterna({ comando }) {
     return (
         <div>
-            <p>Clique abaixo</p>
-            <button onClick={comando}>Clique aqui</button>
+            <p>desce ai vai</p>
+            <button onClick={comando}>aperta eu ai mano</button>
         </div>
     );
 }
